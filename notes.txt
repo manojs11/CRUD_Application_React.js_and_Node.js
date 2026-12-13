@@ -1,0 +1,16 @@
+npm init -y
+npm i express cors
+npm i nodemon -D
+
+
+npm create vite@latest client
+npm i axios
+
+
+To Start Client 
+cd client --> npm run dev ---> http://localhost:5173/
+
+
+
+To Start server
+cd server --> npm start ---> http://localhost:8000/users
