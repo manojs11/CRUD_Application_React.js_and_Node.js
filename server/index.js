@@ -17,9 +17,10 @@ app.use(
     cors({
         origin: [
             "http://localhost:5173",
-            process.env.CLIENT_URL
+            "https://react-crud-frontend-123.vercel.app"
         ],
         methods: ["GET", "POST", "PATCH", "DELETE"],
+        allowedHeaders: ["Content-Type"]
     })
 );
 
